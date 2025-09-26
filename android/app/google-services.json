@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "881074663813",
+    "project_id": "codeissence-25",
+    "storage_bucket": "codeissence-25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:881074663813:android:dfe261b39e5441c55514ec",
+        "android_client_info": {
+          "package_name": "com.codeissence.mindease"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "881074663813-v1hmcbaas6rm8dqjj5340rqdso7cpolt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.codeissence.mindease",
+            "certificate_hash": "1440d6845044e8c26b2600302dd0317863a32204"
+          }
+        },
+        {
+          "client_id": "881074663813-m5enj3qallev7haff9dnbkg9l0i20eb0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBU9K93Q_3CdMvm1aWVfmyDxKGtms2r4P8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "881074663813-m5enj3qallev7haff9dnbkg9l0i20eb0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "881074663813-7aiaopnk48l3oe76nvs3u7n9ar7khtc8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.codeissence25"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:881074663813:android:5057c7a0677d9e975514ec",
+        "android_client_info": {
+          "package_name": "com.example.codeissence_25"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "881074663813-m5enj3qallev7haff9dnbkg9l0i20eb0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBU9K93Q_3CdMvm1aWVfmyDxKGtms2r4P8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "881074663813-m5enj3qallev7haff9dnbkg9l0i20eb0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "881074663813-7aiaopnk48l3oe76nvs3u7n9ar7khtc8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.codeissence25"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
